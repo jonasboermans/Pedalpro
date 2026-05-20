@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PedalPro - Vervolgles Opmaak in Google Docs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="main-header">
+            <div class="header-logo">
+                <div class="logo-icon"><i class="fa-solid fa-bicycle"></i></div>
+                <div class="logo-text">
+                    <span class="brand-name">PedalPro</span>
+                    <span class="brand-tag">Leerlingentool · Les 2</span>
+                </div>
+            </div>
+            <div class="header-title">
+                <h1>Opdracht: Opmaak Herhalen, Tabellen & een Flyer</h1>
+            </div>
+        </header>
+
+        <!-- Main Layout -->
+        <main class="main-layout">
+            <!-- Sidebar Navigation -->
+            <aside class="steps-sidebar">
+                <div class="sidebar-title">Stappenplan</div>
+                <nav class="steps-nav">
+                    <button class="nav-btn active" data-step="1">
+                        <span class="step-num"><i class="fa-solid fa-book-open"></i></span>
+                        <span class="step-title">Theoriekaart</span>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+
+                    <div class="nav-divider"><span><i class="fa-solid fa-file-lines"></i> Deel A · Bedrijfsrapport</span></div>
+
+                    <button class="nav-btn" data-step="2">
+                        <span class="step-num">2</span>
+                        <span class="step-title">Basis & Uitlijning</span>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+                    <button class="nav-btn" data-step="3">
+                        <span class="step-num">3</span>
+                        <span class="step-title">Titels & Koppen</span>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+                    <button class="nav-btn" data-step="4">
+                        <span class="step-num">4</span>
+                        <span class="step-title">Tekstaccenten</span>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+                    <button class="nav-btn" data-step="5">
+                        <span class="step-num">5</span>
+                        <span class="step-title">Lijsten</span>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+                    <button class="nav-btn" data-step="6">
+                        <span class="step-num">6</span>
+                        <span class="step-title">Afbeeldingen</span>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+                    <button class="nav-btn new-step" data-step="7">
+                        <span class="step-num">7</span>
+                        <span class="step-title">Tabellen <span class="new-badge">NIEUW</span></span>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+
+                    <div class="nav-divider"><span><i class="fa-solid fa-bullhorn"></i> Deel B · Promotieflyer</span></div>
+
+                    <button class="nav-btn new-step" data-step="8">
+                        <span class="step-num">8</span>
+                        <span class="step-title">Flyer & Links <span class="new-badge">NIEUW</span></span>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+                </nav>
+            </aside>
+
+            <!-- Content Area -->
+            <section class="content-area">
+
+                <!-- Step 1: Theoriekaart -->
+                <div class="step-content active" id="content-1">
+                    <div class="content-card">
+                        <div class="card-header">
+                            <span class="badge">Spiekbriefje</span>
+                            <h2><i class="fa-solid fa-book-open"></i> Theoriekaart - Alles op één Plek</h2>
+                        </div>
+                        <div class="card-body">
+                            <p class="intro-text">
+                                Welkom terug! Vandaag werk je aan <strong>twee documenten</strong> voor het bedrijf PedalPro: eerst een <strong>bedrijfsrapport</strong> (Deel A), daarna een <strong>promotieflyer</strong> (Deel B). De instructies zijn korter dan gisteren — je weet immers al hoe het werkt. Loop je toch even vast? Hier vind je alles compact terug.
+                            </p>
+
+                            <div class="theory-grid">
+                                <div class="theory-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-font"></i></div>
+                                    <h4>Lettertype & Grootte</h4>
+                                    <p>Werkbalk: linker dropdown = lettertype, rechter = grootte in pt. Voor extra lettertypes: <em>Meer lettertypes</em> onderaan de lijst.</p>
+                                </div>
+
+                                <div class="theory-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-arrows-up-down"></i></div>
+                                    <h4>Regel- & Alinea-afstand</h4>
+                                    <p>Icoontje met streepjes en dubbele pijl, of menu <strong>Opmaak</strong> &rsaquo; <strong>Regel- en alinea-afstand</strong>. Zakelijk: <strong>1,15</strong> + <em>Ruimte na alinea</em>.</p>
+                                </div>
+
+                                <div class="theory-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-align-center"></i></div>
+                                    <h4>Uitlijning</h4>
+                                    <p>Vier knopjes in de werkbalk: links, midden, rechts en <strong>uitvullen</strong> (tekst aan beide kanten recht). Sneltoets midden: <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">Shift</span>+<span class="key-shortcut">E</span>.</p>
+                                </div>
+
+                                <div class="theory-card">
+                                    <div class="theory-icon"><strong style="font-style: normal;">B <em>I</em> <span style="text-decoration: underline;">U</span></strong></div>
+                                    <h4>Vet, Cursief, Onderstrepen</h4>
+                                    <p>Knoppen B/I/U, of <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">B</span> / <span class="key-shortcut">I</span> / <span class="key-shortcut">U</span>. <strong>Doorhalen</strong> (een streep dóór tekst): menu <strong>Opmaak</strong> &rsaquo; <strong>Tekst</strong> &rsaquo; <strong>Doorhalen</strong>.</p>
+                                </div>
+
+                                <div class="theory-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-palette"></i></div>
+                                    <h4>Tekstkleur & Markeren</h4>
+                                    <p>Letter <strong>A</strong> met streepje = tekstkleur. Markeerstift-icoontje ernaast = markeerkleur (achtergrond van de tekst).</p>
+                                </div>
+
+                                <div class="theory-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-paint-roller"></i></div>
+                                    <h4>Opmaak Kopiëren</h4>
+                                    <p>De <strong>verfroller</strong>: klik op tekst met de juiste opmaak, klik op de roller, sleep over de tekst die dezelfde opmaak moet krijgen.</p>
+                                </div>
+
+                                <div class="theory-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-list-ul"></i></div>
+                                    <h4>Lijsten</h4>
+                                    <p><strong>Opsomming</strong> (bolletjes): icoon met bolletjes, of <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">Shift</span>+<span class="key-shortcut">8</span>. <strong>Genummerd</strong> (1, 2, 3): icoon ernaast met cijfers, of <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">Shift</span>+<span class="key-shortcut">7</span>.</p>
+                                </div>
+
+                                <div class="theory-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-image"></i></div>
+                                    <h4>Afbeelding & Tekstomloop</h4>
+                                    <p>Invoegen via <strong>Invoegen</strong> &rsaquo; <strong>Afbeelding</strong>, of plakken met <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">V</span>. Klik 1× op de afbeelding &rarr; kies <strong>Tekstomloop</strong>. Verkleinen? Altijd via een <strong>hoekpunt</strong>.</p>
+                                </div>
+
+                                <div class="theory-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                                    <h4>Zoeken</h4>
+                                    <p><span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">F</span> (Windows) / <span class="key-shortcut">Cmd</span>+<span class="key-shortcut">F</span> (Mac) om snel alle voorkomens van een woord te vinden.</p>
+                                </div>
+
+                                <div class="theory-card highlight-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-table"></i></div>
+                                    <h4>Tabellen <span class="new-badge-inline">NIEUW</span></h4>
+                                    <p>Menu <strong>Invoegen</strong> &rsaquo; <strong>Tabel</strong> &rsaquo; sleep over het rooster om kolommen × rijen te kiezen. Volledige uitleg in stap 7.</p>
+                                </div>
+
+                                <div class="theory-card highlight-card">
+                                    <div class="theory-icon"><i class="fa-solid fa-link"></i></div>
+                                    <h4>Hyperlinks <span class="new-badge-inline">NIEUW</span></h4>
+                                    <p>Selecteer tekst &rarr; <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">K</span> &rarr; typ of plak het webadres. De tekst wordt dan een klikbare link. Uitleg in stap 8.</p>
+                                </div>
+                            </div>
+
+                            <div class="tip-box">
+                                <strong><i class="fa-solid fa-lightbulb"></i> Werkwijze vandaag:</strong> Werk eerst Deel A volledig af (stappen 2 t/m 7), daarna Deel B (stap 8). Vink rechts elke taak af zodra ze klaar is. Kom je er niet uit met een knop? Kom even terug naar deze theoriekaart.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Basis & Uitlijning -->
+                <div class="step-content" id="content-2">
+                    <div class="content-card">
+                        <div class="card-header">
+                            <span class="part-tag part-a"><i class="fa-solid fa-file-lines"></i> Deel A · Bedrijfsrapport</span>
+                            <span class="badge">Stap 2</span>
+                            <h2>Basisopmaak & Uitlijning</h2>
+                        </div>
+                        <div class="card-body">
+                            <p class="intro-text">
+                                Open het document <strong>"PedalPro - Bedrijfsrapport"</strong>. Maak er een professioneel leesbaar geheel van. Details staan op de <a href="#" class="inline-link" data-goto="1">theoriekaart</a>.
+                            </p>
+
+                            <div class="instructions-box compact">
+                                <h3><i class="fa-solid fa-list-check"></i> Wat moet je doen?</h3>
+                                <ol class="styled-list">
+                                    <li>Selecteer het <strong>hele document</strong> en zet het lettertype op <strong>Arial</strong> of <strong>Calibri</strong>, grootte <strong>11 pt</strong>.</li>
+                                    <li>Stel de <strong>regelafstand</strong> in op <strong>1,15</strong> en voeg <strong>ruimte na elke alinea</strong> toe.</li>
+                                    <li>Selecteer de <strong>eerste twee regels</strong> (de titel en ondertitel) en <strong>centreer</strong> ze.</li>
+                                    <li>Zoek de lange alinea onder het kopje <strong>Duurzaamheid</strong>. Selecteer deze en pas <strong>uitvullen</strong> (justify) toe, zodat de tekst aan beide kanten mooi recht staat. Bekijk het verschil met de andere alinea's.</li>
+                                </ol>
+                            </div>
+
+                            <div class="self-check">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Het document oogt rustig en leesbaar. De titel staat netjes gecentreerd, en de Duurzaamheid-alinea heeft rechte randen aan beide zijden.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Titels & Koppen -->
+                <div class="step-content" id="content-3">
+                    <div class="content-card">
+                        <div class="card-header">
+                            <span class="part-tag part-a"><i class="fa-solid fa-file-lines"></i> Deel A · Bedrijfsrapport</span>
+                            <span class="badge">Stap 3</span>
+                            <h2>Titels en Koppen Structureren</h2>
+                        </div>
+                        <div class="card-body">
+                            <p class="intro-text">
+                                Geef het rapport een duidelijke hiërarchie in PedalPro's huisstijl: <strong>donkerblauw</strong> voor titels en koppen.
+                            </p>
+
+                            <div class="instructions-box compact">
+                                <h3><i class="fa-solid fa-list-check"></i> Wat moet je doen?</h3>
+                                <ol class="styled-list">
+                                    <li><strong>Hoofdtitel</strong> <code>PedalPro - Jouw partner voor elke fietsrit</code>: Montserrat, <strong>22 pt</strong>, vet, donkerblauw.</li>
+                                    <li><strong>Ondertitel</strong> <code>Bedrijfsrapport 2026</code>: Montserrat, <strong>13 pt</strong>, vet, donkergrijs.</li>
+                                    <li>Pas op <strong>alle zes de tussenkoppen</strong> dezelfde opmaak toe (Montserrat, <strong>14 pt</strong>, vet, donkerblauw):
+                                        <ul>
+                                            <li><code>Onze Geschiedenis</code></li>
+                                            <li><code>Onze Visie</code></li>
+                                            <li><code>Ons Aanbod</code></li>
+                                            <li><code>Service en Reparaties</code></li>
+                                            <li><code>Duurzaamheid</code></li>
+                                            <li><code>Openingstijden en Contact</code></li>
+                                        </ul>
+                                    </li>
+                                </ol>
+                                <div class="tip-box">
+                                    <strong><i class="fa-solid fa-lightbulb"></i> Sneltip:</strong> Werk de eerste tussenkop af en gebruik de <strong>verfroller</strong> om de opmaak in één beweging naar de andere vijf te kopiëren. Dat scheelt veel tijd!
+                                </div>
+                            </div>
+
+                            <div class="self-check">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>De lezer ziet in één oogopslag de titel en waar elk van de zes onderdelen begint.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Accenten -->
+                <div class="step-content" id="content-4">
+                    <div class="content-card">
+                        <div class="card-header">
+                            <span class="part-tag part-a"><i class="fa-solid fa-file-lines"></i> Deel A · Bedrijfsrapport</span>
+                            <span class="badge">Stap 4</span>
+                            <h2>Tekstaccenten</h2>
+                        </div>
+                        <div class="card-body">
+                            <p class="intro-text">
+                                Trek de aandacht naar wat belangrijk is voor een snelle lezer.
+                            </p>
+
+                            <div class="instructions-box compact">
+                                <h3><i class="fa-solid fa-list-check"></i> Wat moet je doen?</h3>
+                                <ol class="styled-list">
+                                    <li><strong>Vet</strong>: maak <em>alle</em> voorkomens van het woord <strong>PedalPro</strong> in de lopende tekst vetgedrukt (de hoofdtitel is al opgemaakt). Gebruik <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">F</span> om er geen te missen — er zijn er heel wat!</li>
+                                    <li><strong>Cursief</strong>: zet de slogan cursief: <code>"Fiets verder, fiets beter."</code></li>
+                                    <li><strong>Cursief</strong>: zet ook de vraag <code>Wist je dat ...?</code> onder Duurzaamheid volledig cursief.</li>
+                                    <li><strong>Tekstkleur + markeren</strong>: maak deze elementen <strong>donkerblauw</strong> én geef ze een <strong>oranje of gele markeerkleur</strong>:
+                                        <ul>
+                                            <li>De prijs <code>€ 49,00</code> en de prijs <code>€ 89,00</code></li>
+                                            <li>De openingstijden <code>09:00 tot 18:00</code></li>
+                                            <li>De koopavond <code>donderdag ... tot 21:00</code></li>
+                                        </ul>
+                                    </li>
+                                    <li><strong>Onderstrepen</strong>: onderstreep <code>info@pedalpro.be</code> en het telefoonnummer <code>+32 9 123 45 67</code>.</li>
+                                </ol>
+                            </div>
+
+                            <div class="self-check">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Wie het document vluchtig scant, ziet meteen de bedrijfsnaam, de slogan, de prijzen, de openingstijden en de contactgegevens.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5: Lijsten -->
+                <div class="step-content" id="content-5">
+                    <div class="content-card">
+                        <div class="card-header">
+                            <span class="part-tag part-a"><i class="fa-solid fa-file-lines"></i> Deel A · Bedrijfsrapport</span>
+                            <span class="badge">Stap 5</span>
+                            <h2>Opsomming én Genummerde Lijst</h2>
+                        </div>
+                        <div class="card-body">
+                            <p class="intro-text">
+                                In dit document staan twee soorten reeksen. Een reeks zonder vaste volgorde wordt een <strong>opsomming</strong> (bolletjes). Een reeks waarbij de volgorde wél belangrijk is, wordt een <strong>genummerde lijst</strong> (1, 2, 3...).
+                            </p>
+
+                            <div class="instructions-box compact">
+                                <h3><i class="fa-solid fa-list-check"></i> Wat moet je doen?</h3>
+                                <ol class="styled-list">
+                                    <li><strong>Opsomming met bolletjes:</strong> onder het kopje <strong>Onze Visie</strong> staan drie zinnen die beginnen met "Persoonlijk advies...", "Snelle service..." en "Gratis pechverhelping...". Selecteer deze drie zinnen en maak er een <strong>opsommingslijst met bolletjes</strong> van.</li>
+                                    <li><strong>Genummerde lijst:</strong> onder het kopje <strong>Service en Reparaties</strong> staan vier zinnen die de stappen van een reparatie beschrijven ("Je brengt je fiets binnen...", enz.). De volgorde is hier belangrijk! Selecteer deze vier zinnen en maak er een <strong>genummerde lijst</strong> van.
+                                        <div class="tip-box" style="margin-top: 8px;">
+                                            <strong><i class="fa-solid fa-lightbulb"></i> Welk knopje?</strong><br>
+                                            Het icoontje voor genummerde lijsten staat <em>naast</em> dat van de bolletjes in de werkbalk. Hover erover om de juiste te vinden, of gebruik <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">Shift</span>+<span class="key-shortcut">7</span>.
+                                        </div>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="self-check">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Onder Onze Visie staan drie bolletjes, onder Service en Reparaties staat een genummerde lijst van 1 tot 4.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6: Afbeeldingen -->
+                <div class="step-content" id="content-6">
+                    <div class="content-card">
+                        <div class="card-header">
+                            <span class="part-tag part-a"><i class="fa-solid fa-file-lines"></i> Deel A · Bedrijfsrapport</span>
+                            <span class="badge">Stap 6</span>
+                            <h2>Afbeeldingen & Tekstomloop</h2>
+                        </div>
+                        <div class="card-body">
+                            <p class="intro-text">
+                                Maak het rapport visueel sterker met drie afbeeldingen. Je oefent twee plaatsingen: een <strong>gecentreerde</strong> afbeelding bovenaan en twee afbeeldingen met <strong>tekstomloop</strong> (één rechts, één links).
+                            </p>
+
+                            <div class="instructions-box">
+                                <h3><i class="fa-solid fa-list-check"></i> Wat moet je doen?</h3>
+                                <ol class="styled-list">
+                                    <li><strong>Logo bovenaan (gecentreerd):</strong> kopieer het logo hieronder en plak het <strong>helemaal bovenaan</strong> het document, op een nieuwe lege regel boven de titel. Verklein het tot ongeveer <strong>6 cm</strong> breed en <strong>centreer</strong> het. (Laat de tekstomloop op "In tekstregel" staan.)
+                                        <div class="logo-preview-container">
+                                            <img src="pedalpro_logo.png" alt="PedalPro Logo" class="inline-logo-preview">
+                                            <p class="img-caption">Rechtermuisknop &rarr; Afbeelding kopiëren</p>
+                                        </div>
+                                    </li>
+                                    <li><strong>Fiets-afbeelding (omloop rechts):</strong> kopieer de afbeelding hieronder en plak ze in de alinea onder <strong>Ons Aanbod</strong>. Verklein tot ca. <strong>4 cm</strong>, zet de <strong>tekstomloop</strong> aan en plaats ze aan de <strong>rechterkant</strong>.
+                                        <div class="logo-preview-container">
+                                            <img src="fiets_illustratie.png" alt="Fiets illustratie" class="inline-logo-preview" style="max-width: 150px;">
+                                        </div>
+                                    </li>
+                                    <li><strong>Werkplaats-afbeelding (omloop links):</strong> kopieer de afbeelding hieronder en plak ze in de alinea onder <strong>Service en Reparaties</strong>. Verklein tot ca. <strong>4 cm</strong>, zet de <strong>tekstomloop</strong> aan en plaats ze aan de <strong>linkerkant</strong>.
+                                        <div class="logo-preview-container">
+                                            <img src="werkplaats_illustratie.png" alt="Werkplaats illustratie" class="inline-logo-preview" style="max-width: 150px;">
+                                        </div>
+                                    </li>
+                                </ol>
+                                <div class="tip-box">
+                                    <strong><i class="fa-solid fa-lightbulb"></i> Onthoud:</strong> verkleinen doe je altijd via een <strong>hoekpunt</strong>, nooit via een zijkant — anders vervormt de afbeelding!
+                                </div>
+                            </div>
+
+                            <div class="self-check">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Het logo staat gecentreerd bovenaan. De fiets staat rechts met tekst eromheen, de werkplaats links met tekst eromheen. Geen enkele afbeelding is vervormd.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 7: NEW - Tabellen -->
+                <div class="step-content" id="content-7">
+                    <div class="content-card new-concept">
+                        <div class="card-header new-header">
+                            <span class="part-tag part-a"><i class="fa-solid fa-file-lines"></i> Deel A · Bedrijfsrapport</span>
+                            <span class="badge new-badge">Nieuw · Stap 7</span>
+                            <h2><i class="fa-solid fa-table"></i> Tabellen Invoegen & Opmaken</h2>
+                        </div>
+                        <div class="card-body">
+                            <p class="intro-text">
+                                Tot nu toe organiseerde je informatie in alinea's en lijsten. Nu leer je een krachtige derde manier: de <strong>tabel</strong>. Daarmee plaats je informatie met meerdere eigenschappen (model, type én prijs) overzichtelijk naast elkaar.
+                            </p>
+
+                            <div class="theory-box">
+                                <h3><i class="fa-solid fa-graduation-cap"></i> Theorie: Waarom een Tabel?</h3>
+                                <p>
+                                    Een tabel bestaat uit <strong>rijen</strong> (horizontaal) en <strong>kolommen</strong> (verticaal). Je gebruikt een tabel wanneer je voor verschillende items <em>dezelfde soort gegevens</em> wil tonen: een prijslijst, een uurrooster of een productoverzicht.
+                                </p>
+                                <p>
+                                    De <strong>eerste rij</strong> is de <strong>hoofding</strong>: daarin staan de titels van de kolommen. Door die rij visueel te onderscheiden (gekleurde achtergrond, vette tekst) zie je meteen wat in elke kolom staat.
+                                </p>
+                            </div>
+
+                            <div class="instructions-box">
+                                <h3><i class="fa-solid fa-list-check"></i> Stappenplan</h3>
+                                <ol class="styled-list">
+                                    <li><strong>Cursor plaatsen:</strong> klik op de lege regel direct onder de zin <em>"Hieronder vind je een overzicht van onze populairste modellen:"</em> (in de sectie <strong>Ons Aanbod</strong>). Verwijder daar het tekstje <code>[TABEL 1 - ...]</code>.</li>
+                                    <li><strong>Tabel invoegen:</strong> ga naar <strong>Invoegen</strong> &rsaquo; <strong>Tabel</strong> en sleep over het rooster tot je <strong>4 kolommen × 6 rijen</strong> hebt. Klik om in te voegen.</li>
+                                    <li><strong>Tabel invullen</strong> (spring met <span class="key-shortcut">Tab</span> van cel naar cel):
+                                        <div class="table-preview">
+                                            <table class="instr-table">
+                                                <thead>
+                                                    <tr><th>Model</th><th>Type</th><th>Specificatie</th><th>Prijs</th></tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr><td>CityFlow 50</td><td>Stadsfiets</td><td>7 versnellingen</td><td>€ 599</td></tr>
+                                                    <tr><td>TrailMaster X</td><td>Mountainbike</td><td>21 versnellingen</td><td>€ 1.299</td></tr>
+                                                    <tr><td>UrbanGlide E-City</td><td>Elektrische fiets</td><td>80 km bereik</td><td>€ 2.499</td></tr>
+                                                    <tr><td>JuniorRider 24</td><td>Kinderfiets</td><td>6 versnellingen</td><td>€ 349</td></tr>
+                                                    <tr><td>SpeedLine Carbon</td><td>Racefiets</td><td>22 versnellingen</td><td>€ 1.899</td></tr>
+                                                </tbody>
+                                            </table>
+                                            <p class="img-caption">Zo ziet je tabel er inhoudelijk uit (de opmaak volgt hieronder).</p>
+                                        </div>
+                                    </li>
+                                    <li><strong>Hoofding opmaken:</strong> selecteer de volledige eerste rij (sleep over de vier bovenste cellen) en maak de tekst <strong>vet</strong> en <strong>wit</strong>. Geef de cellen een <strong>donkerblauwe achtergrondkleur</strong> via het <strong>Celachtergrondkleur</strong>-icoon (verfemmertje) in de werkbalk.
+                                        <div class="tip-box" style="margin-top: 8px;">
+                                            <strong><i class="fa-solid fa-lightbulb"></i> Verfemmertje niet te zien?</strong><br>
+                                            Klik rechts op een cel &rarr; <strong>Eigenschappen van tabel</strong> &rarr; <strong>Kleur</strong> &rarr; <strong>Cel-achtergrondkleur</strong>.
+                                        </div>
+                                    </li>
+                                    <li><strong>Tekst centreren:</strong> selecteer de volledige tabel en klik op <strong>Midden uitlijnen</strong>. Alle waarden staan nu netjes gecentreerd.</li>
+                                    <li><strong>Kolombreedte aanpassen:</strong> sleep de verticale lijnen tussen de kolommen. "Model" en "Type" mogen breder, "Prijs" mag smaller.</li>
+                                    <li><strong>Prijzen accentueren:</strong> selecteer de vijf prijzen in de laatste kolom (niet de hoofding) en geef ze de kleur <strong>oranje</strong>, zodat de prijs altijd direct opvalt.</li>
+                                </ol>
+                            </div>
+
+                            <div class="self-check">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Je tabel heeft een donkerblauwe hoofding met witte vette tekst, de data staat gecentreerd, en de prijzen springen er oranje uit.</span>
+                            </div>
+
+                            <div class="extra-challenge">
+                                <h4><i class="fa-solid fa-fire"></i> Extra uitdaging (optioneel)</h4>
+                                <p>Voeg onderaan de tabel een <strong>extra rij</strong> toe (rechtermuisknop &rarr; <strong>Rij eronder invoegen</strong>) en vul daar je eigen droomfiets in: een verzonnen model, type, specificatie en prijs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 8: NEW - Flyer (Deel B) -->
+                <div class="step-content" id="content-8">
+                    <div class="content-card new-concept">
+                        <div class="card-header new-header">
+                            <span class="part-tag part-b"><i class="fa-solid fa-bullhorn"></i> Deel B · Promotieflyer</span>
+                            <span class="badge new-badge">Stap 8</span>
+                            <h2><i class="fa-solid fa-bullhorn"></i> De Promotieflyer & Hyperlinks</h2>
+                        </div>
+                        <div class="card-body">
+                            <p class="intro-text">
+                                Tijd voor een tweede, visueler document! Open <strong>"PedalPro - Lente-actie"</strong>. Je past hier alles toe wat je al kent, plus één nieuw trucje: <strong>hyperlinks</strong> maken. Een flyer mag opvallender zijn dan een rapport.
+                            </p>
+
+                            <div class="theory-box">
+                                <h3><i class="fa-solid fa-graduation-cap"></i> Theorie: Hyperlinks</h3>
+                                <p>
+                                    Een <strong>hyperlink</strong> is klikbare tekst die naar een webadres of e-mailadres verwijst. In een digitaal document kan de lezer er meteen op klikken. Je maakt een link door tekst te selecteren en op <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">K</span> te drukken (of menu <strong>Invoegen</strong> &rsaquo; <strong>Link</strong>).
+                                </p>
+                            </div>
+
+                            <div class="instructions-box">
+                                <h3><i class="fa-solid fa-list-check"></i> Stappenplan</h3>
+                                <ol class="styled-list">
+                                    <li><strong>Basisopmaak:</strong> selecteer het hele document en zet het op <strong>Arial/Calibri 11 pt</strong>, regelafstand <strong>1,15</strong>, ruimte na alinea.</li>
+                                    <li><strong>Titel:</strong> maak de titel <code>Lente-actie bij PedalPro</code> op als Montserrat, <strong>26 pt</strong>, vet, <strong>oranje</strong>, en <strong>centreer</strong> hem.</li>
+                                    <li><strong>Banner invoegen:</strong> verwijder eerst de tekst <code>[BANNER - hier voeg je in stap 8 de afbeelding 'lente_actie_banner.png' gecentreerd in]</code> uit je document. Kopieer daarna de banner hieronder en plak die in de plaats. Centreer de banner (tekstomloop "In tekstregel") en maak hem indien nodig wat kleiner.
+                                        <div class="logo-preview-container">
+                                            <img src="lente_actie_banner.png" alt="Lente-actie banner" class="inline-logo-preview" style="max-width: 320px;">
+                                        </div>
+                                    </li>
+                                    <li><strong>Tussenkoppen:</strong> maak <code>Onze Actieprijzen</code>, <code>Extra Voordeel</code> en <code>Hoe profiteer je van de actie?</code> op als Montserrat, <strong>14 pt</strong>, vet, oranje.</li>
+                                    <li><strong>Actietabel invoegen:</strong> verwijder de regel <code>[TABEL 2 - ...]</code> en voeg een tabel van <strong>3 kolommen × 5 rijen</strong> in. Vul ze zo in:
+                                        <div class="table-preview">
+                                            <table class="instr-table orange-head">
+                                                <thead>
+                                                    <tr><th>Model</th><th>Normale prijs</th><th>Actieprijs</th></tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr><td>CityFlow 50</td><td>€ 599</td><td>€ 499</td></tr>
+                                                    <tr><td>TrailMaster X</td><td>€ 1.299</td><td>€ 1.099</td></tr>
+                                                    <tr><td>UrbanGlide E-City</td><td>€ 2.499</td><td>€ 2.199</td></tr>
+                                                    <tr><td>JuniorRider 24</td><td>€ 349</td><td>€ 279</td></tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </li>
+                                    <li><strong>Tabel opmaken:</strong> geef de hoofding een <strong>oranje achtergrond</strong> met <strong>witte vette tekst</strong>, centreer alle cellen, en maak de <strong>actieprijzen</strong> in de laatste kolom <strong>vet en groen</strong>.</li>
+                                    <li><strong>Doorhalen:</strong> haal alle prijzen in de kolom <strong>"Normale prijs"</strong> door (een streep er dóór), zodat duidelijk is dat die prijzen niet meer gelden. (Menu <strong>Opmaak</strong> &rsaquo; <strong>Tekst</strong> &rsaquo; <strong>Doorhalen</strong>.)</li>
+                                    <li><strong>Hyperlinks maken:</strong>
+                                        <ul>
+                                            <li>Selecteer <code>www.pedalpro.be</code> en maak er met <span class="key-shortcut">Ctrl</span>+<span class="key-shortcut">K</span> een link van naar <code>https://www.pedalpro.be</code>.</li>
+                                            <li>Selecteer <code>info@pedalpro.be</code> en maak er een link van naar <code>mailto:info@pedalpro.be</code>.</li>
+                                        </ul>
+                                    </li>
+                                    <li><strong>Afsluiter:</strong> maak de laatste regel <code>Tot snel bij PedalPro - Fiets verder, fiets beter!</code> <strong>vet</strong>, <strong>cursief</strong> en <strong>gecentreerd</strong>.</li>
+                                </ol>
+                            </div>
+
+                            <div class="self-check">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>De flyer ziet er fris en aantrekkelijk uit: gecentreerde titel en banner, een oranje actietabel met doorgehaalde oude prijzen, en twee werkende hyperlinks.</span>
+                            </div>
+
+                            <div class="extra-challenge">
+                                <h4><i class="fa-solid fa-fire"></i> Extra uitdaging (optioneel)</h4>
+                                <p>Bereken hoeveel korting (in euro) je krijgt op elk model en voeg een vierde kolom <strong>"Jij bespaart"</strong> toe aan de actietabel. Maak die bedragen groen en vet.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Checklist & Progress -->
+            <section class="checklist-area">
+                <div class="checklist-card">
+                    <div class="checklist-header">
+                        <h2>Jouw Voortgang</h2>
+                        <div class="progress-container">
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-bar" id="progressBar"></div>
+                            </div>
+                            <span class="progress-text" id="progressText">0% voltooid</span>
+                        </div>
+                    </div>
+                    
+                    <div class="checklist-body">
+                        <h3>Controlelijst</h3>
+                        
+                        <div class="checklist-group" data-step="1">
+                            <h4>Stap 1: Theoriekaart</h4>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-1-1">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Theoriekaart doorgelezen</span>
+                            </label>
+                        </div>
+
+                        <div class="checklist-divider">Deel A · Bedrijfsrapport</div>
+
+                        <div class="checklist-group" data-step="2">
+                            <h4>Stap 2: Basis & Uitlijning</h4>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-2-1">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Arial/Calibri 11 pt, regelafstand 1,15, ruimte na alinea</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-2-2">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Titel + ondertitel gecentreerd</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-2-3">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Duurzaamheid-alinea uitgevuld</span>
+                            </label>
+                        </div>
+
+                        <div class="checklist-group" data-step="3">
+                            <h4>Stap 3: Titels & Koppen</h4>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-3-1">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Hoofdtitel Montserrat 22 pt, vet, blauw</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-3-2">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Ondertitel Montserrat 13 pt, vet, grijs</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-3-3">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">6 tussenkoppen Montserrat 14 pt, vet, blauw</span>
+                            </label>
+                        </div>
+
+                        <div class="checklist-group" data-step="4">
+                            <h4>Stap 4: Tekstaccenten</h4>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-4-1">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">PedalPro overal vetgedrukt</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-4-2">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Slogan + "Wist je dat" cursief</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-4-3">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Prijzen & tijden blauw + gemarkeerd</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-4-4">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">E-mail & telefoon onderstreept</span>
+                            </label>
+                        </div>
+
+                        <div class="checklist-group" data-step="5">
+                            <h4>Stap 5: Lijsten</h4>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-5-1">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Opsomming met bolletjes (Onze Visie)</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-5-2">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Genummerde lijst (Service en Reparaties)</span>
+                            </label>
+                        </div>
+
+                        <div class="checklist-group" data-step="6">
+                            <h4>Stap 6: Afbeeldingen</h4>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-6-1">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Logo bovenaan, gecentreerd</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-6-2">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Fiets-afbeelding, omloop rechts</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-6-3">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Werkplaats-afbeelding, omloop links</span>
+                            </label>
+                        </div>
+
+                        <div class="checklist-group new-group" data-step="7">
+                            <h4>Stap 7: Tabellen <span class="new-badge-inline">NIEUW</span></h4>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-7-1">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Tabel 4×6 ingevoegd en ingevuld</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-7-2">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Hoofdrij: blauw + witte vette tekst</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-7-3">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Tekst gecentreerd, kolombreedtes aangepast</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-7-4">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Prijzen in oranje</span>
+                            </label>
+                        </div>
+
+                        <div class="checklist-divider deel-b">Deel B · Promotieflyer</div>
+
+                        <div class="checklist-group new-group" data-step="8">
+                            <h4>Stap 8: Flyer & Links <span class="new-badge-inline">NIEUW</span></h4>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-8-1">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Basisopmaak toegepast</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-8-2">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Titel oranje, gecentreerd</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-8-3">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Banner ingevoegd, gecentreerd</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-8-4">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">3 tussenkoppen opgemaakt</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-8-5">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Actietabel 3×5 ingevoegd & opgemaakt</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-8-6">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Normale prijzen doorgehaald</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-8-7">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">2 hyperlinks gemaakt</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" id="task-8-8">
+                                <span class="custom-checkbox"></span>
+                                <span class="task-label">Afsluiter vet, cursief, gecentreerd</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="checklist-footer">
+                        <button id="resetBtn" class="btn-reset"><i class="fa-solid fa-rotate-left"></i> Reset Voortgang</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Celebration overlay -->
+        <div class="celebration-overlay" id="celebrationOverlay">
+            <div class="celebration-card">
+                <div class="celebration-icon"><i class="fa-solid fa-trophy"></i></div>
+                <h2>Knap gedaan!</h2>
+                <p>Je hebt <strong>beide documenten</strong> volledig afgewerkt: een professioneel bedrijfsrapport én een aantrekkelijke promotieflyer. Bovendien beheers je nu twee nieuwe concepten: <strong>tabellen</strong> en <strong>hyperlinks</strong>.</p>
+                <div class="final-instructions">
+                    <p><strong>Wat moet je nu doen?</strong></p>
+                    <ol>
+                        <li>Lees beide documenten nog één keer rustig door.</li>
+                        <li>Controleer of de tabellen mooi zijn uitgelijnd en alles correct staat.</li>
+                        <li>Lever beide documenten in volgens de instructies van je leerkracht.</li>
+                    </ol>
+                </div>
+                <button class="btn-close-celebration" id="closeCelebBtn">Sluiten</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
